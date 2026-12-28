@@ -4,7 +4,6 @@
 # HOST-SUFFIX: 3
 # TOTAL: 3
 
-# ───── oyunfor 自有域名（HOST-SUFFIX 已覆盖全部子域）─────
-HOST-SUFFIX,oyunfor.com,Oyunfor
-HOST-SUFFIX,oyunfor.com.tr,Oyunfor
-HOST-SUFFIX,oyunfor.net,Oyunfor
+host-suffix,oyunfor.com,Oyunfor
+host-suffix,oyunfor.com.tr,Oyunfor
+host-suffix,oyunfor.net,Oyunfor
