@@ -1,0 +1,10 @@
+# NAME: Oyunfor
+# AUTHOR: local
+# UPDATED: 2026-12-27 18:56:12
+# HOST-SUFFIX: 3
+# TOTAL: 3
+
+# ───── oyunfor 自有域名（HOST-SUFFIX 已覆盖全部子域）─────
+HOST-SUFFIX,oyunfor.com,Oyunfor
+HOST-SUFFIX,oyunfor.com.tr,Oyunfor
+HOST-SUFFIX,oyunfor.net,Oyunfor
